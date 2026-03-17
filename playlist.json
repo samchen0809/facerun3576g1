@@ -1,0 +1,104 @@
+{
+  "version": 2,
+  "updated_at": "2026-03-13",
+  "playlist_name": "YT影片播放庫",
+  "settings": {
+    "github_raw_base": "https://raw.githubusercontent.com/samchen0809/facerun3576g1/main/",
+    "default_resolution": "1080p",
+    "cache_ttl_minutes": 30,
+    "display": {
+      "aspect_ratio": "16:9",
+      "output": "HDMI",
+      "target_device": "TV",
+      "orientation": "landscape"
+    },
+    "watermark": {
+      "enabled": true,
+      "text": "YouTube  FunFit",
+      "position": "bottom_right",
+      "font_size_sp": 16,
+      "text_color": "#CCFFFFFF",
+      "background_color": "#66000000",
+      "margin_dp": 16,
+      "padding_dp": 8
+    }
+  },
+  "categories": [
+    { "key": "demo1", "label": "Bike A", "color": "#4CAF50" },
+    { "key": "demo2", "label": "Bike B", "color": "#2196F3" },
+    { "key": "demo3", "label": "Bike C", "color": "#FF9800" },
+    { "key": "demo4", "label": "Bike D", "color": "#9C27B0" },
+    { "key": "demo5", "label": "Bike E", "color": "#607D8B" }
+  ],
+  "bgm_presets": [
+    { "name": "BGM1", "filename": "bgm1.mp3" },
+    { "name": "BGM2", "filename": "bgm2.mp3" },
+    { "name": "BGM3", "filename": "bgm3.mp3" }
+  ],
+  "videos": [
+    {
+      "id": "5gK3p5P4zRE",
+      "title": "Test 1",
+      "url": "https://www.youtube.com/watch?v=5gK3p5P4zRE",
+      "category": "demo1",
+      "default_speed": 1.0,
+      "preferred_resolution": "1080p",
+      "note": "驗證用A",
+      "enabled": true
+    },
+    {
+      "id": "wqXdZElrZ5A",
+      "title": "Test 2",
+      "url": "https://www.youtube.com/watch?v=wqXdZElrZ5A",
+      "category": "demo2",
+      "default_speed": 1.0,
+      "preferred_resolution": "1080p",
+      "note": "驗證用B",
+      "enabled": true
+    },
+    {
+      "id": "sOpm6E1lnpc",
+      "title": "Test 3",
+      "url": "https://www.youtube.com/watch?v=sOpm6E1lnpc",
+      "category": "demo3",
+      "default_speed": 1.0,
+      "preferred_resolution": "1440p",
+      "note": "驗證用C",
+      "enabled": true
+    },
+    {
+      "id": "jbn3aO2uA_4",
+      "title": "Test 4",
+      "url": "https://www.youtube.com/watch?v=jbn3aO2uA_4",
+      "category": "demo4",
+      "default_speed": 1.0,
+      "preferred_resolution": "1440p",
+      "note": "驗證用D",
+      "enabled": true
+    },
+    {
+      "id": "3FNWS-izj4k",
+      "title": "Test 5",
+      "url": "https://www.youtube.com/watch?v=3FNWS-izj4k",
+      "category": "demo5",
+      "default_speed": 1.0,
+      "preferred_resolution": "1080p",
+      "note": "驗證用E",
+      "enabled": true
+    },
+
+    {
+      "id": "ry4lWd7scuA",
+      "title": "Test 6",
+      "url": "https://www.youtube.com/watch?v=ry4lWd7scuA",
+      "category": "demo5",
+      "default_speed": 1.0,
+      "preferred_resolution": "1080p",
+      "note": "驗證用F",
+      "enabled": true
+    }
+
+
+
+  ]
+}
